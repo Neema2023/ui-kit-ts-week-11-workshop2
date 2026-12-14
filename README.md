@@ -5,7 +5,7 @@ A typed React 19 component library (Vite, TypeScript strict, Tailwind v4, clsx) 
 ## Run
     npm install
     npm run dev
-    npm run build
+    
 
 ## Deploy
 
